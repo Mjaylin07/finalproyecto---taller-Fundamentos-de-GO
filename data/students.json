@@ -1,0 +1,30 @@
+{
+  "100": {
+    "id": "100",
+    "nombre": "África",
+    "apellido": "Mujica",
+    "email": "africa@uaq.mx",
+    "created_at": "2026-06-30T21:38:02.3200356-06:00"
+  },
+  "101": {
+    "id": "101",
+    "nombre": "Edy",
+    "apellido": "Osmar",
+    "email": "edy.osmar@uaq.mx",
+    "created_at": "2026-06-30T21:38:02.3200356-06:00"
+  },
+  "22222": {
+    "id": "22222",
+    "nombre": "Michel",
+    "apellido": "Mujica",
+    "email": "michhh@gmail.com",
+    "created_at": "2026-06-30T21:55:53.2521151-06:00"
+  },
+  "353390": {
+    "id": "353390",
+    "nombre": "Orlando",
+    "apellido": "Mujica",
+    "email": "orlando.m@gmail.com",
+    "created_at": "2026-06-30T21:53:36.5069099-06:00"
+  }
+}

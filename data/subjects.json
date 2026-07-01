@@ -1,0 +1,38 @@
+{
+  "55555": {
+    "id": "55555",
+    "nombre": "",
+    "creditos": 6,
+    "profesor": "Mauricio"
+  },
+  "77777": {
+    "id": "77777",
+    "nombre": "POO",
+    "creditos": 8,
+    "profesor": "Carlos"
+  },
+  "89898": {
+    "id": "89898",
+    "nombre": "Interfaces",
+    "creditos": 10,
+    "profesor": "Laura"
+  },
+  "IF01": {
+    "id": "IF01",
+    "nombre": "Programación en Go",
+    "creditos": 8,
+    "profesor": "Dr. Corona"
+  },
+  "IF02": {
+    "id": "IF02",
+    "nombre": "Bases de Datos",
+    "creditos": 6,
+    "profesor": "Prof. Martín"
+  },
+  "avero": {
+    "id": "avero",
+    "nombre": "3",
+    "creditos": 10,
+    "profesor": "Laura"
+  }
+}
